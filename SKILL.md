@@ -1,5 +1,7 @@
 ---
 name: copt-solver
+metadata:
+  version: "1.0.0"
 description: 使用 COPT（杉数求解器）或 coptpy 进行运筹优化求解，处理 Gurobi 替代或 Gurobi/CPLEX 到 COPT 的迁移、LP/MIP/SOCP/SDP/NLP 建模、IIS 不可行诊断、许可证与求解日志。
 ---
 

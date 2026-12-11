@@ -10,6 +10,8 @@
 
 ## 快速安装与调用
 
+**下载 ZIP（v1.0.0）**：解压后，将整个 `copt-solver` 文件夹放入 Agent 的 `skills/` 目录。[下载 v1.0.0 安装包](https://github.com/wsy1011/COPT-solver-skill/releases/download/v1.0.0/copt-solver-v1.0.0.zip)
+
 使用 Node.js 22.20+，在需要使用 Skill 的项目目录运行以下任一命令，按提示选择 Agent。跨项目安装可加 `-g`。[skills CLI](https://github.com/vercel-labs/skills#install-a-skill)
 
 ```sh
@@ -20,7 +22,7 @@ npx skills add "/path/to/COPT-solver-skill" --skill copt-solver
 npx skills add wsy1011/COPT-solver-skill --skill copt-solver
 ```
 
-手动安装时，将 `SKILL.md`、`references/` 和 `scripts/` 一起复制到 Agent 的 `skills/copt-solver/` 目录。安装后可在 Codex 中输入下面的请求。
+安装后可在 Codex 中输入下面的请求。
 
 > $copt-solver 这个模型返回 INFEASIBLE。请用 IIS 找出冲突的约束和变量边界，并解释它们为什么不能同时满足。
 
