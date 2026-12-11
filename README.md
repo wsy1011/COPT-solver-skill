@@ -7,3 +7,5 @@
 - 在已配置 COPT 的项目 Python 环境下，从仓库根目录运行 `python skills/copt-solver/scripts/smoke_test.py`。测试覆盖 LP、MIP、MPS 写入与读回，以及不可行模型的 IIS。
 
 技能以 COPT 9.0 为文档基线，仍需安装所用接口并按官方说明配置许可。[杉数求解器中文手册](https://guide.coap.online/copt/zh-doc/)
+
+需要复现旧版项目时，可查阅 2026 年 1 月 30 日归档的 COPT 8.0.1 英文手册。技能中的现行 API 示例以 9.0 手册和本机 9.0.1 实测为准。[arXiv:2208.14314v4](https://arxiv.org/abs/2208.14314v4)

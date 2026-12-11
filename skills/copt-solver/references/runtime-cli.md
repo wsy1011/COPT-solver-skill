@@ -7,6 +7,10 @@
 - 安装包自带的 `docs/copt-userguide_cn/index.html`、`examples` 和 Python 包中的 `coptcore.pyi` 可用于离线确认当前构建行为。独立 CLI 和 Python wheel 分别报告版本，遇到行为差异时记录两边的版本和构建日期。
 - Python 依赖装到项目选择的解释器中。优先按项目版本约束安装官方 wheel。Windows ZIP 安装、环境变量配置和离线 Python 接口见官方说明。[安装与授权](https://guide.coap.online/copt/zh-doc/install.html) · [Python 接口](https://guide.coap.online/copt/zh-doc/pythoninterface.html)
 
+## 旧版复现
+
+Ge 等人在 arXiv 归档的英文手册 v4（2026 年 1 月 30 日）对应 **COPT 8.0.1**，可用于核对旧脚本和归档日志。具体差异可查两版手册的 *Attributes* 章节。8.0.1 文档分别列出 `HasLpSol`、`HasMipSol`，并以 `BestBnd` 表示整数求解中的界。9.0 文档优先使用 `HasSol` 和 `ObjBound`，本技能的结果检查采用这套接口。复现旧项目时记录实际求解器版本，并用对应版本的接口验证。[8.0.1 英文归档](https://arxiv.org/abs/2208.14314v4) · [9.0 属性说明](https://guide.coap.online/copt/zh-doc/attribute.html)
+
 ## 本地许可
 
 成对配置 `license.dat` 和 `license.key`。可以在同时存放两个文件的目录中运行 `copt_licgen -v`，并检查本地校验结果。`COPT_LICENSE_DIR` 指向许可证目录。遇到授权警告或仅有限规模求解时，核实当前进程看到的许可目录和实际加载行为。交付日志时仅摘录状态，许可证文件及密钥留在本机许可目录。[许可证配置和常见问题](https://guide.coap.online/copt/zh-doc/install.html) · [常见问题](https://guide.coap.online/copt/zh-doc/faq.html)
